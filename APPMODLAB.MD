@@ -11,7 +11,7 @@ modernizationTools: []
 agenticTools: []
 tags: ["mainframe-migration", "vsam", "batch-processing", "event-driven"]
 extensions: ["github.copilot"]
-thumbnail: ""
+thumbnail: "https://raw.githubusercontent.com/EmeaAppGbb/appmodlab-cobol-to-java/main/assets/thumbnail-gpt-image.png"
 video: ""
 version: "1.0.0"
 ---
